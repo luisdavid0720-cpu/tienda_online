@@ -1,0 +1,179 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #f8f8f8;
+  color: #222;
+  font-family: 'Poppins', sans-serif;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+
+header {
+  background: #070000;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.logo-titulo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+header img {
+  width: 60px;
+  height: auto;
+}
+
+
+.carrito-derecha {
+  width: 60px;
+}
+
+
+.carrito {
+  padding: 20px 40px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.carrito h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.carrito h4 {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ccc;
+  color: #333;
+}
+
+.producto {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.producto img {
+  width: 90px;
+  border-radius: 10px;
+}
+
+.info {
+  flex: 1;
+  margin-left: 15px;
+}
+
+.info h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.info p {
+  margin: 3px 0;
+  font-weight: 500;
+  color: #444;
+}
+
+/* Contador de cantidad */
+.contador {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.contador button {
+  background-color: #eee;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.contador button:hover {
+  background-color: #ccc;
+}
+
+
+.resumen {
+  text-align: right;
+  margin-top: 25px;
+  border-top: 2px solid #222;
+  padding-top: 15px;
+}
+
+.resumen p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+.total {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+
+.btn-pagar {
+  display: inline-block;
+  margin-top: 10px;
+  background-color: #000;
+  color: #fff;
+  padding: 10px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn-pagar:hover {
+  background-color: #ff9d00;
+  color: black;
+}
+
+
+
+.tarjetas {
+  text-align: right;
+  margin-top: 12px;
+}
+
+.tarjetas img {
+  width: 45px;
+  margin-left: 8px;
+}
+
+@media (max-width: 768px) {
+  .carrito {
+    padding: 20px;
+  }
+
+  .producto {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .info { margin: 10px 0; }
+
+  .resumen,
+  .tarjetas { text-align: center; }
+}

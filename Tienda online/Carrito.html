@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito de Compras</title>
+  <link rel="stylesheet" href="carrito.css">
+</head>
+<body>
+
+<header>
+  <div class="logo-titulo">
+    <img src="img/Carrito.jpg" alt="Logo Carrito Izquierdo">
+    <h1>PRODUCTS HUB</h1>
+  </div>
+  <img src="img/Carrito.jpg" alt="Logo Carrito Derecho" class="carrito-derecha">
+</header>
+
+<div class="carrito">
+  <h3>CARRITO DE COMPRAS</h3>
+  <h4>ENVÍO ESPECIAL PARA TI</h4>
+
+  <div id="lista-carrito"></div>
+
+  <div class="resumen">
+    <p><strong>SUBTOTAL:</strong> COP <span id="subtotal">0</span></p>
+    <p><strong>ENVÍO:</strong> COP <span id="envio">5.000</span></p>
+    <hr>
+    <p class="total">TOTAL: COP <span id="total">0</span></p>
+    <button class="btn-pagar">PAGAR</button>
+  </div>
+</div>
+
+<script src="carrito.js"></script>
+
+</body>
+</html>
